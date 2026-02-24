@@ -23,7 +23,7 @@ export default function Projects() {
             isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
-          {projects.map((project, i) => (
+          {projects.map((project) => (
             <Card
               key={project.id}
               className="flex flex-col p-6 lg:p-8"
